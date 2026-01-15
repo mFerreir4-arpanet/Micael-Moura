@@ -1,0 +1,49 @@
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Arquivos de backup e temporários
+*.bak
+*.tmp
+*~
+*.swp
+*.swo
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.*.local
+
+# Arquivos de build (se houver)
+dist/
+build/
+*.min.js
+*.min.css
+
+# Arquivos de documentação interna (manter apenas README.md)
+PALETA_*.md
+PLACEHOLDERS.md
+RESUMO_*.md
+SOFTWARES_*.md
+VARIACOES_*.md
+SOLUCAO_IMAGENS_GITHUB.md
+
+# Scripts de organização local
+organizar_imagens.bat
+
+# Pastas não utilizadas
+assets/
